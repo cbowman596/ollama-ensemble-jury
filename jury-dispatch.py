@@ -19,7 +19,7 @@ from urllib.parse import urlparse
 
 MODELS = [
     "kimi-k2.6:cloud",
-    "deepseek-v4-flash:cloud",
+    "deepseek-v4-pro:cloud",
     "glm-5.1:cloud"
 ]
 
